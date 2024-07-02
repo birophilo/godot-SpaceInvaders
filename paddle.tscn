@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://dnn5dgmhotx00"]
+
+[ext_resource type="Texture2D" uid="uid://bce30tbn8xfnj" path="res://assets/puck.png" id="1_eci1x"]
+[ext_resource type="Script" path="res://paddle.gd" id="1_qseps"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lx7wj"]
+size = Vector2(140, 42)
+
+[node name="Paddle" type="CharacterBody2D"]
+script = ExtResource("1_qseps")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_eci1x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_lx7wj")

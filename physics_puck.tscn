@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cw7enig7v777n"]
+
+[ext_resource type="Texture2D" uid="uid://08ee4p4mw0rd" path="res://assets/crap-ball.jpeg" id="1_f58b6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_05uqj"]
+radius = 125.196
+
+[node name="PhysicsPuck" type="RigidBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_f58b6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_05uqj")

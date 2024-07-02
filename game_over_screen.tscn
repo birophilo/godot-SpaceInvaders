@@ -1,0 +1,39 @@
+[gd_scene load_steps=2 format=3 uid="uid://cpym1nuckgkn5"]
+
+[ext_resource type="Script" path="res://game_over_screen.gd" id="1_l62l0"]
+
+[node name="GameOverScreen" type="CanvasLayer"]
+script = ExtResource("1_l62l0")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel" type="Panel" parent="Control"]
+layout_mode = 0
+offset_left = -18.0
+offset_top = -16.0
+offset_right = 1172.0
+offset_bottom = 670.0
+
+[node name="Button" type="Button" parent="Control/Panel"]
+layout_mode = 0
+offset_left = 486.0
+offset_top = 310.0
+offset_right = 693.0
+offset_bottom = 370.0
+theme_override_font_sizes/font_size = 32
+text = "Main Menu"
+
+[node name="GameOverLabel" type="Label" parent="Control/Panel"]
+layout_mode = 0
+offset_left = 422.0
+offset_top = 186.0
+offset_right = 773.0
+offset_bottom = 263.0
+theme_override_font_sizes/font_size = 56
+text = "GAME OVER"
+
+[connection signal="pressed" from="Control/Panel/Button" to="." method="_on_button_pressed"]

@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://d14g87hjrnssu"]
+
+[ext_resource type="Script" path="res://main_menu.gd" id="1_xxi5u"]
+
+[node name="MainMenu" type="CanvasLayer"]
+script = ExtResource("1_xxi5u")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel" type="Panel" parent="Control"]
+layout_mode = 0
+offset_right = 1144.0
+offset_bottom = 648.0
+
+[node name="Button" type="Button" parent="Control/Panel"]
+layout_mode = 0
+offset_left = 433.0
+offset_top = 260.0
+offset_right = 707.0
+offset_bottom = 332.0
+theme_override_font_sizes/font_size = 32
+text = "START GAME"
+
+[connection signal="pressed" from="Control/Panel/Button" to="." method="_on_button_pressed"]
